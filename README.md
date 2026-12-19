@@ -11,7 +11,7 @@
 
 4.选择post请求的Payload，左下角选择Base64<img width="197" height="150" alt="image" src="https://github.com/user-attachments/assets/e4ae6892-7d34-4d50-9952-1761500aff19" />，将其全部复制后填入脚本中的B64_PAYLOAD栏位
 
-5.根据请求头填入对应的cookie
+5.根据请求头填入对应的cookie、Origin、Referer
 
 6.运行查看结果，在倒数第二行看到对应输出<KID>:<KEY><img width="226" height="92" alt="image" src="https://github.com/user-attachments/assets/35633439-89a9-4807-8a78-87471da25ec7" />
 
