@@ -1,0 +1,2 @@
+# get_xcream_video_key
+一个用于获取xcream网站上视频解密密钥的脚本
